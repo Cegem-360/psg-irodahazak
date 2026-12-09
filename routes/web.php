@@ -5,6 +5,7 @@ declare(strict_types=1);
 use App\Actions\ExportFavorites;
 use App\Actions\PrintProperty;
 use App\Actions\SwitchLocale;
+use App\Enums\ArticlePageKey;
 use App\Livewire\Pages;
 use App\Livewire\Pages\Company\About;
 use App\Livewire\Pages\Company\Contact;
@@ -72,6 +73,9 @@ Route::livewire('/impresszum', Impressum::class)->name('impressum');
 // Hungarian-only pages (no English twin)
 Route::livewire('/fekete-richard', Founder::class)->name('fekete-richard');
 Route::livewire('/budapest/irodaberleti-dijak', RentalFees::class)->name('rental-fees');
+foreach ([ArticlePageKey::LeaseRenegotiation, ArticlePageKey::OfficeSearch, ArticlePageKey::ServicedOrTraditionalOffice, ArticlePageKey::OfficeSpacePerPerson] as $guide) {
+    Route::livewire($guide->path(), Pages\Guide\Show::class)->name($guide->value);
+}
 
 // Office categories (the old "for sale" category is the sale list itself)
 Route::permanentRedirect('/budapest/elado-irodak', '/elado-irodahazak');

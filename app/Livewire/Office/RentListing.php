@@ -187,7 +187,7 @@ final class RentListing extends Component
         return view('livewire.office.rent-listing', [
             'offices' => $this->getOffices(),
             // The intro is Hungarian copy; the English category pages keep the plain list
-            'intro' => app()->getLocale() === 'hu' ? $category?->intro : null,
+            'intro' => app()->getLocale() === 'hu' ? $this->introOf($category) : null,
         ]);
     }
 
@@ -204,6 +204,22 @@ final class RentListing extends Component
             'CASE WHEN min_available_area <= ? AND available_area >= ? THEN 0 ELSE 1 END',
             [self::AREA_MAX, self::AREA_MIN],
         );
+    }
+
+    /**
+     * The category's intro, its ":count" replaced by the category's current
+     * number of office buildings (the figure under the heading without filters),
+     * so the text never disagrees with the list.
+     */
+    private function introOf(?Category $category): ?string
+    {
+        if (blank($category?->intro)) {
+            return null;
+        }
+
+        return str_contains($category->intro, ':count')
+            ? str_replace(':count', (string) Property::query()->rent()->active()->inCategory($category)->count(), $category->intro)
+            : $category->intro;
     }
 
     /**

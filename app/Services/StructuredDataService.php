@@ -202,6 +202,24 @@ final class StructuredDataService
     }
 
     /**
+     * A service of the company (lease renegotiation, office search), provided in Budapest.
+     *
+     * @return array<string, mixed>
+     */
+    public function service(string $name, string $description, string $url): array
+    {
+        return [
+            '@context' => 'https://schema.org',
+            '@type' => 'Service',
+            'name' => $name,
+            'description' => $description,
+            'url' => $url,
+            'provider' => ['@id' => $this->organizationId()],
+            'areaServed' => ['@type' => 'City', 'name' => 'Budapest'],
+        ];
+    }
+
+    /**
      * @param  list<array{question: string, answer: string}>  $questions
      * @return array<string, mixed>
      */

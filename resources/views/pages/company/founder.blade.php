@@ -46,7 +46,7 @@
                         <li>{!! __('<strong>Httpool, Bank Center, 250–300 m².</strong> Selecting the city centre office of an international company in one of the premium buildings of District V, from enquiry to signing in 2.5 months.') !!}</li>
                     </ul>
 
-                    <p>{!! __('Other clients include KRKA (Gateway Office Park) and Centrica. Client testimonials can be read on the <a wire:navigate.hover href=":url">home page</a>.', ['url' => route('home')]) !!}</p>
+                    <p>{!! __('Other clients include KRKA (Gateway Office Park) and Centrica. Client testimonials can be read on the <a wire:navigate.hover href=":url">home page</a>.', ['url' => route('home'), 'search_url' => route('office-search'), 'renegotiation_url' => route('lease-renegotiation')]) !!}</p>
 
                     <h2>{{ __('Education') }}</h2>
 

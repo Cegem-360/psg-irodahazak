@@ -23,6 +23,14 @@
                 {{ __('How much does an office cost in Budapest today? Fee bands, operating fees and parking per submarket:') }}
                 <a wire:navigate.hover href="{{ route('rental-fees') }}" class="font-semibold text-accent hover:underline">{{ ArticlePage::for(ArticlePageKey::RentalFees)->link_label }}</a>
             </p>
+        @elseif (app()->getLocale() === 'hu')
+            {{-- /kiado-irodak: how the office search works, and the fee bands --}}
+            <p class="mb-8 text-center text-lg text-gray-700">
+                {{ __('How we work, with five case studies:') }}
+                <a wire:navigate.hover href="{{ route(ArticlePageKey::OfficeSearch->value) }}" class="font-semibold text-accent hover:underline">{{ __('office search in Budapest') }}</a>.
+                {{ __('Fee bands per submarket:') }}
+                <a wire:navigate.hover href="{{ route('rental-fees') }}" class="font-semibold text-accent hover:underline">{{ ArticlePage::for(ArticlePageKey::RentalFees)->link_label }}</a>
+            </p>
         @endif
         <x-glass-panel class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div class="hidden md:block relative">

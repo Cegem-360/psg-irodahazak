@@ -21,10 +21,10 @@ beforeEach(function (): void {
     $this->actingAs(User::factory()->create());
 });
 
-it('lists the two article pages and offers no way to create or delete one', function (): void {
+it('lists the six article pages and offers no way to create or delete one', function (): void {
     livewire(ListArticlePages::class)
         ->assertCanSeeTableRecords(ArticlePage::query()->get())
-        ->assertCountTableRecords(2);
+        ->assertCountTableRecords(6);
 
     expect(ArticlePageResource::canCreate())->toBeFalse();
 });

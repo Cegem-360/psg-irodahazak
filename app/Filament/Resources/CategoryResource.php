@@ -77,7 +77,7 @@ final class CategoryResource extends Resource
                     ]),
                 RichEditor::make('intro')
                     ->label('Bevezető')
-                    ->helperText('A magyar oldalon a cím alatt, a lista előtt jelenik meg. Ha üres, a díjsáv-oldalra mutató sor látszik helyette.')
+                    ->helperText('A magyar oldalon a cím alatt, a lista előtt jelenik meg. Ha üres, a díjsáv-oldalra mutató sor látszik helyette. A „:count” helyére a kategória aktuális irodaházszáma kerül (ugyanaz, mint a cím alatt), így azt nem kell kézzel frissíteni.')
                     ->toolbarButtons(['bold', 'italic', 'link', 'undo', 'redo']),
             ]);
     }

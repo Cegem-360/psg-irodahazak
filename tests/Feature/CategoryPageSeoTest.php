@@ -87,3 +87,16 @@ it('falls back to the generic English title while the copy has no translation', 
         ->assertOk()
         ->assertDontSee('XIII. kerület | PSG Irodaházak', false);
 });
+
+it('puts the live building count into the intro, so it matches the count under the heading', function (): void {
+    /** @var TestCase $this */
+    $category = vaciUtCategory();
+    $category->update(['intro' => '<p>A XIII. kerület :count irodaházában együtt több mint 137 ezer m² kiadó terület.</p>']);
+    Property::factory()->count(3)->create()->each(fn (Property $property) => $property->categories()->attach($category));
+
+    $this->get('/budapest/kiado-vaci-uti-irodak')
+        ->assertOk()
+        ->assertSeeText('(3 irodaház)')
+        ->assertSeeText('A XIII. kerület 3 irodaházában')
+        ->assertDontSeeText(':count');
+});

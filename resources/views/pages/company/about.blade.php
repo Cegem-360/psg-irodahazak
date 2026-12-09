@@ -31,9 +31,9 @@
 
                     <h2>{{ __('What we do') }}</h2>
 
-                    <p>{!! __('<strong><a wire:navigate.hover href=":url">Office search.</a></strong> We assess headcount, working patterns and budget, calculate the space needed from these, and present five to seven options from the offer of 230 office buildings. We organise the viewings, have seating plans made for the shortlisted offices, and negotiate the lease with the tenant\'s interests in mind. The service is free of charge for the tenant.', ['url' => route('kiado-irodak')]) !!}</p>
+                    <p>{!! __('<strong><a wire:navigate.hover href=":url">Office search.</a></strong> We assess headcount, working patterns and budget, calculate the space needed from these, and present five to seven options from the offer of 230 office buildings. We organise the viewings, have seating plans made for the shortlisted offices, and negotiate the lease with the tenant\'s interests in mind. The service is free of charge for the tenant.', ['url' => route('kiado-irodak'), 'search_url' => route('office-search')]) !!}</p>
 
-                    <p>{!! __('<strong>Lease renegotiation.</strong> When the lease expires, we renegotiate the rent and terms, the lease term and the fit-out contribution with the current landlord. The option to move is the strongest negotiating argument, and we know exactly what it would cost. We work on a success fee basis, based on the savings achieved.') !!}</p>
+                    <p>{!! __('<strong>Lease renegotiation.</strong> When the lease expires, we renegotiate the rent and terms, the lease term and the fit-out contribution with the current landlord. The option to move is the strongest negotiating argument, and we know exactly what it would cost. We work on a success fee basis, based on the savings achieved.', ['renegotiation_url' => route('lease-renegotiation')]) !!}</p>
 
                     <p>{!! __('<strong><a wire:navigate.hover href=":url">Serviced office.</a></strong> Brokerage of furnished, ready-to-move-in offices and coworking spaces, when a company is looking for space for a few people up to 50, or plans for a short term.', ['url' => route('budapest.category', ['category' => 'kiado-azonnali-szolgaltatott-irodak'])]) !!}</p>
 

@@ -99,6 +99,13 @@ table.data-table {
 }
 
 /* Tables of the admin-edited article pages (rental fees, operating fee): scroll sideways on phones */
+/* The client logos next to the case studies of the office search page */
+.article-page img {
+    max-height: 4rem;
+    width: auto;
+    margin: 0;
+}
+
 .article-page table {
     display: block;
     overflow-x: auto;
