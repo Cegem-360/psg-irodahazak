@@ -63,8 +63,8 @@ it('links the four pages to each other and from the existing pages', function ()
         ->assertSeeHtml('href="'.route('lease-renegotiation').'">bérleti szerződés újratárgyalása</a>');
 
     $this->get(route('fekete-richard'))
-        ->assertSeeHtml('href="'.route('office-search').'">irodakeresés Budapesten</a>')
-        ->assertSeeHtml('href="'.route('lease-renegotiation').'">bérleti szerződés újratárgyalása</a>');
+        ->assertSeeHtml('href="/irodakereses">irodakeresés Budapesten</a>')
+        ->assertSeeHtml('href="/berleti-szerzodes-ujratargyalas">bérleti szerződés újratárgyalása</a>');
 
     $this->get(route('kiado-irodak'))
         ->assertSeeHtml('href="'.route('office-search').'" class="font-semibold text-accent hover:underline">irodakeresés Budapesten</a>');

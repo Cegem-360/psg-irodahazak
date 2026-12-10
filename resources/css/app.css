@@ -98,6 +98,14 @@ table.data-table {
     }
 }
 
+/* The founder page's admin-edited text opens with a lead paragraph (prose-lg "lead") */
+.founder-page > p:first-child {
+    font-size: 1.2222em;
+    line-height: 1.4545;
+    margin-top: 0;
+    color: var(--tw-prose-lead);
+}
+
 /* Tables of the admin-edited article pages (rental fees, operating fee): scroll sideways on phones */
 /* The client logos next to the case studies of the office search page */
 .article-page img {

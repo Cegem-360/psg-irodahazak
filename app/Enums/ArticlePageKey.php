@@ -12,6 +12,8 @@ use Filament\Support\Contracts\HasLabel;
  *
  * Two of them describe a service of the company (Service schema, no dates on
  * the page), the others are articles (Article schema, publication date).
+ * The founder page is a profile: only its headline, meta and text are edited,
+ * it has no dates, FAQ or call to action.
  */
 enum ArticlePageKey: string implements HasLabel
 {
@@ -21,6 +23,7 @@ enum ArticlePageKey: string implements HasLabel
     case OfficeSearch = 'office-search';
     case ServicedOrTraditionalOffice = 'serviced-or-traditional-office';
     case OfficeSpacePerPerson = 'office-space-per-person';
+    case Founder = 'fekete-richard';
 
     public function getLabel(): string
     {
@@ -31,6 +34,7 @@ enum ArticlePageKey: string implements HasLabel
             self::OfficeSearch => 'Irodakeresés, esettanulmányokkal (szolgáltatás)',
             self::ServicedOrTraditionalOffice => 'Szolgáltatott vagy hagyományos iroda (cikk)',
             self::OfficeSpacePerPerson => 'Hány négyzetméter iroda kell egy főre (cikk)',
+            self::Founder => 'Fekete Richárd bemutatkozó oldala',
         };
     }
 
@@ -46,12 +50,21 @@ enum ArticlePageKey: string implements HasLabel
             self::OfficeSearch => '/irodakereses',
             self::ServicedOrTraditionalOffice => '/szolgaltatott-vagy-hagyomanyos-iroda',
             self::OfficeSpacePerPerson => '/hany-negyzetmeter-iroda-kell-egy-fore',
+            self::Founder => '/fekete-richard',
         };
     }
 
     public function isService(): bool
     {
         return in_array($this, [self::LeaseRenegotiation, self::OfficeSearch], true);
+    }
+
+    /**
+     * The founder page has no dates, FAQ or call to action.
+     */
+    public function isProfile(): bool
+    {
+        return $this === self::Founder;
     }
 
     public function url(): string

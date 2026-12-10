@@ -26,7 +26,8 @@ use Override;
 use UnitEnum;
 
 /**
- * The fixed article pages (rental fee overview, operating fee article). Their
+ * The fixed article pages (rental fee overview, operating fee article, the
+ * service pages and guides) and the founder page. Their
  * routes are in the code, so records are only edited, never created or deleted.
  */
 final class ArticlePageResource extends Resource
@@ -51,7 +52,7 @@ final class ArticlePageResource extends Resource
         return $schema
             ->columns(1)
             ->components([
-                Section::make('Cím, keresőtalálat és dátumok')
+                Section::make(fn (?ArticlePage $record): string => $record?->key->isProfile() ? 'Cím és keresőtalálat' : 'Cím, keresőtalálat és dátumok')
                     ->columns(2)
                     ->schema([
                         TextInput::make('headline')
@@ -61,7 +62,7 @@ final class ArticlePageResource extends Resource
                             ->columnSpanFull(),
                         TextInput::make('short_title')
                             ->label('Rövid cím')
-                            ->helperText('A morzsamenüben és a láblécben.')
+                            ->helperText(fn (?ArticlePage $record): string => $record?->key->isProfile() ? 'A morzsamenüben.' : 'A morzsamenüben és a láblécben.')
                             ->required()
                             ->maxLength(255),
                         TextInput::make('link_label')
@@ -81,18 +82,22 @@ final class ArticlePageResource extends Resource
                             ->columnSpanFull(),
                         DatePicker::make('published_on')
                             ->label('Megjelenés dátuma')
-                            ->required(),
+                            ->required()
+                            ->hidden(fn (?ArticlePage $record): bool => (bool) $record?->key->isProfile()),
                         DatePicker::make('last_updated_on')
                             ->label('Utolsó frissítés')
                             ->helperText('Az oldalon látható dátum és a keresőknek jelzett módosítási dátum.')
                             ->required()
-                            ->afterOrEqual('published_on'),
+                            ->afterOrEqual('published_on')
+                            ->hidden(fn (?ArticlePage $record): bool => (bool) $record?->key->isProfile()),
                     ]),
                 Section::make('Szöveg')
                     ->schema([
                         RichEditor::make('body')
-                            ->label('Cikk szövege')
-                            ->helperText('A főcím és a dátum alatt, a gyakori kérdések előtt. A táblázat celláiba kattintva a sorok és oszlopok a táblázat-gombokkal bővíthetők vagy törölhetők.')
+                            ->label(fn (?ArticlePage $record): string => $record?->key->isProfile() ? 'Az oldal szövege' : 'Cikk szövege')
+                            ->helperText(fn (?ArticlePage $record): string => $record?->key->isProfile()
+                                ? 'A fénykép mellett, a főcím alatt; az első bekezdés nagyobb betűvel jelenik meg. Alatta a névjegy (telefon, e-mail, LinkedIn) változatlan marad.'
+                                : 'A főcím és a dátum alatt, a gyakori kérdések előtt. A táblázat celláiba kattintva a sorok és oszlopok a táblázat-gombokkal bővíthetők vagy törölhetők.')
                             ->required()
                             ->toolbarButtons([
                                 ['bold', 'italic', 'link', 'small'],
@@ -104,10 +109,12 @@ final class ArticlePageResource extends Resource
                         RichEditor::make('cta')
                             ->label('Ajánlatkérő doboz szövege')
                             ->helperText('Az „Ajánlatot kérek” gomb fölött.')
-                            ->toolbarButtons(['bold', 'italic', 'link', 'undo', 'redo']),
+                            ->toolbarButtons(['bold', 'italic', 'link', 'undo', 'redo'])
+                            ->hidden(fn (?ArticlePage $record): bool => (bool) $record?->key->isProfile()),
                     ]),
                 Section::make('Gyakori kérdések')
                     ->description('Az oldalon és a keresőknek szóló FAQ-adatban is szó szerint ez jelenik meg.')
+                    ->hidden(fn (?ArticlePage $record): bool => (bool) $record?->key->isProfile())
                     ->schema([
                         Repeater::make('faqs')
                             ->hiddenLabel()

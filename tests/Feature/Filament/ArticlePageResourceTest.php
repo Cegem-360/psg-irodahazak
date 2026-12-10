@@ -21,10 +21,10 @@ beforeEach(function (): void {
     $this->actingAs(User::factory()->create());
 });
 
-it('lists the six article pages and offers no way to create or delete one', function (): void {
+it('lists the six article pages and the founder page and offers no way to create or delete one', function (): void {
     livewire(ListArticlePages::class)
         ->assertCanSeeTableRecords(ArticlePage::query()->get())
-        ->assertCountTableRecords(6);
+        ->assertCountTableRecords(7);
 
     expect(ArticlePageResource::canCreate())->toBeFalse();
 });
@@ -80,4 +80,32 @@ it('shows the update date of the operating fee article next to its publication d
         ->getContent();
 
     expect(jsonLdNode($html, 'Article')['dateModified'])->toBe('2027-02-03');
+});
+
+it('shows the owner\'s edits of the founder page, which has no dates, FAQ or call to action to fill in', function (): void {
+    /** @var TestCase $this */
+    livewire(EditArticlePage::class, ['record' => ArticlePage::for(ArticlePageKey::Founder)->id])
+        ->assertFormFieldHidden('published_on')
+        ->assertFormFieldHidden('last_updated_on')
+        ->assertFormFieldHidden('cta')
+        ->assertFormFieldHidden('faqs')
+        ->fillForm([
+            'headline' => 'Fekete Richárd, alapító ügyvezető',
+            'meta_title' => 'Fekete Richárd | PSG Irodaházak',
+            'body' => '<p>Fekete Richárd 2002 óta dolgozik az ingatlanpiacon.</p><h2>Szakmai út</h2><p>Új szöveg.</p>',
+        ])
+        ->call('save')
+        ->assertHasNoFormErrors()
+        ->assertNotified();
+
+    $html = $this->get(route('fekete-richard'))
+        ->assertOk()
+        ->assertSeeText('Fekete Richárd, alapító ügyvezető')
+        ->assertSeeHtml('<title>Fekete Richárd | PSG Irodaházak</title>')
+        ->assertSeeHtml('<h2>Szakmai út</h2><p>Új szöveg.</p>')
+        ->assertDontSeeText('Pályáját 2002-ben a Tömb Ingatlanhasznosító Kft.-nél kezdte')
+        ->assertSeeText('Property Solution Group Kft.')
+        ->getContent();
+
+    expect(jsonLdNode($html, 'ProfilePage')['mainEntity']['@id'])->toBe(jsonLdNode($html, 'Person')['@id']);
 });
