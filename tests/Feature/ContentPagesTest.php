@@ -7,6 +7,7 @@ use App\Models\BlogPost;
 use App\Models\Category;
 use App\Models\News;
 use App\Models\Property;
+use App\Services\StructuredDataService;
 use Illuminate\Support\Facades\File;
 use Tests\TestCase;
 
@@ -57,6 +58,7 @@ it('presents the founder as a Person that the organization and the pages point t
     $html = $this->get('/fekete-richard')
         ->assertOk()
         ->assertSeeText('Fekete Richárd, ügyvezető')
+        ->assertSeeHtml('alt="Fekete Richárd, a PSG Irodaházak ügyvezetője"')
         ->assertDontSee('társtulajdonos')
         ->getContent();
 
@@ -75,7 +77,7 @@ it('presents the founder as a Person that the organization and the pages point t
             'knowsAbout' => ['irodabérlés Budapest', 'irodabérleti szerződés tárgyalása', 'irodaház értékesítés'],
         ])
         ->and(array_column($person['alumniOf'], 'name'))->toBe(['Budapesti Gazdasági Egyetem', 'Budapesti Műszaki és Gazdaságtudományi Egyetem'])
-        ->and($person)->not->toHaveKey('image');
+        ->and($person['image'])->toBe(asset(StructuredDataService::FOUNDER_PHOTO));
 });
 
 it('states the founder career in the wording also published elsewhere (Fekete Richárd 2026-11-25)', function (): void {

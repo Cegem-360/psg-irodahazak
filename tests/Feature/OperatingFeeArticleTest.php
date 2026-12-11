@@ -70,5 +70,5 @@ it('lists the article in the sitemap once', function (): void {
 
 it('names the article in llms.txt', function (): void {
     expect(file_get_contents(public_path('llms.txt')))
-        ->toContain('- [Üzemeltetési díj irodabérlésnél](https://psg-irodahazak.hu/hirek/uzemeltetesi-dij-irodaberles): mit tartalmaz, mennyi Budapesten 2026-ban, elszámolás és tárgyalás');
+        ->toContain('- [Üzemeltetési díj irodabérlésnél](https://psg-irodahazak.hu/hirek/uzemeltetesi-dij-irodaberles): mit tartalmaz az üzemeltetési díj, és mekkora a budapesti irodaházakban');
 });

@@ -17,7 +17,7 @@
             <article class="p-4 md:p-8 grid grid-cols-1 lg:grid-cols-3 gap-10">
                 @if ($structuredData->founderPhotoUrl())
                     <div>
-                        <img src="{{ $structuredData->founderPhotoUrl() }}" width="1200" height="1360"
+                        <img src="{{ $structuredData->founderPhotoUrl() }}" width="800" height="1214"
                             alt="{{ __('Fekete Richárd, managing director of PSG Irodaházak') }}"
                             class="w-full h-auto rounded-xl shadow-lg lg:sticky lg:top-8">
                     </div>

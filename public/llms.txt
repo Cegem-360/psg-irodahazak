@@ -1,35 +1,80 @@
 # PSG Irodaházak
 
-> A PSG Irodaházak a Property Solution Group Kft. irodabérbeadási és ingatlan-tanácsadói márkája. 2014 óta segít cégeknek irodát találni Budapesten, bérleti szerződést tárgyalni és újratárgyalni, valamint irodaházat eladni. 230 budapesti irodaház aktuális kínálatát kezeli; ajánlatot 24 órán belül küld, a bérlőknek a közvetítés díjmentes.
+> A PSG Irodaházak a Property Solution Group Kft. (alapítva: 2014, Budapest) irodabérbeadási és ingatlan-tanácsadói márkája. 230 budapesti irodaház aktuális kínálatát kezeljük, az A kategóriás irodaházak szinte teljes körét lefedve. Cégeknek segítünk irodát találni, bérleti szerződést tárgyalni és újratárgyalni, irodaházat eladni vagy raktárt keresni. 16 év irodapiaci tapasztalat, több mint 250 megkötött szerződés, 100 ezer m² fölötti bérbe adott terület. Ajánlatot 24 órán belül küldünk.
 
-Ügyvezető: Fekete Richárd. Székhely: 1016 Budapest, Derék u. 2. Telefon: +36 20 381 3917. E-mail: info@psg-irodahazak.hu.
+Cég: Property Solution Group Kft. · Székhely: 1016 Budapest, Derék u. 2. · Telefon: +36 20 381 3917 · E-mail: info@psg-irodahazak.hu · Ügyvezető: Fekete Richárd · Nyelvek: magyar, angol (az angol oldalak az /office-to-let/ és /offices-for-rent útvonalon).
+
+Az adatlapokon szereplő díjak kínálati díjak, havonta frissülnek a bérbeadók és kizárólagos megbízott tanácsadók riportjaiból. A bérleti díj EUR/m²/hó, az üzemeltetési díj HUF/m²/hó vagy EUR/m²/hó, a parkolás EUR/hely/hó; minden díj nettó, 27% ÁFA nélkül. A szolgáltatott irodák ára EUR/fő/hó.
 
 ## Fő oldalak
 
-- [Kiadó irodák Budapesten](https://psg-irodahazak.hu/kiado-irodak): a kiadó irodaházak teljes listája térképpel, bérleti és üzemeltetési díjakkal.
-- [Irodabérleti díjak Budapesten 2026](https://psg-irodahazak.hu/budapest/irodaberleti-dijak): 230 irodaház díjsávjai alpiaconként, 2026. novemberi adatok.
-- [Eladó irodaházak](https://psg-irodahazak.hu/elado-irodahazak): eladó irodaházak és irodák Budapesten és környékén.
-- [Rólunk](https://psg-irodahazak.hu/rolunk): a PSG Irodaházak szolgáltatásai, működése és cégadatai.
-- [Fekete Richárd, ügyvezető](https://psg-irodahazak.hu/fekete-richard): az alapító és ügyvezető szakmai útja és ügyletei.
-- [Kapcsolat](https://psg-irodahazak.hu/kapcsolat): ajánlatkérés és elérhetőségek.
-- [Üzemeltetési díj irodabérlésnél](https://psg-irodahazak.hu/hirek/uzemeltetesi-dij-irodaberles): mit tartalmaz, mennyi Budapesten 2026-ban, elszámolás és tárgyalás
-- [Bérleti szerződés újratárgyalása](https://psg-irodahazak.hu/berleti-szerzodes-ujratargyalas): sikerdíjas újratárgyalás a jelenlegi bérbeadóval, a folyamat lépései és az elérhető kedvezmények
+- [Kiadó irodák Budapesten](https://psg-irodahazak.hu/kiado-irodak): a teljes kínálat, 230 irodaház, szűrhető lista
+- [Irodabérleti díjak Budapesten 2026](https://psg-irodahazak.hu/budapest/irodaberleti-dijak): 230 irodaház díjsávjai alpiaconként (belváros, Váci út, Dél-Buda, Buda, Pest), üzemeltetési díj, parkolás, közös területi szorzó; 2026. decemberi adatok
+- [Eladó irodaházak](https://psg-irodahazak.hu/elado-irodahazak): eladó irodaházak, irodák és telkek Budapesten
+- [Rólunk](https://psg-irodahazak.hu/rolunk): a cég története, számok, szolgáltatások
+- [Fekete Richárd, ügyvezető](https://psg-irodahazak.hu/fekete-richard): az alapító és ügyvezető szakmai útja, módszere és referenciaügyletei
 - [Irodakeresés Budapesten](https://psg-irodahazak.hu/irodakereses): a folyamat hat lépése, időigény, öt esettanulmány (Netlock, Gasztvitál, Electron Holding, Httpool, Terrapark Next)
+- [Bérleti szerződés újratárgyalása](https://psg-irodahazak.hu/berleti-szerzodes-ujratargyalas): sikerdíjas újratárgyalás a jelenlegi bérbeadóval, a folyamat lépései és az elérhető kedvezmények
+- [Kapcsolat](https://psg-irodahazak.hu/kapcsolat): elérhetőségek, ajánlatkérő űrlap, nyitvatartás
+- [Hírek](https://psg-irodahazak.hu/hirek): budapesti irodapiaci hírek és saját tranzakciók
+
+## Útmutatók
+
 - [Szolgáltatott vagy hagyományos iroda](https://psg-irodahazak.hu/szolgaltatott-vagy-hagyomanyos-iroda): költség, futamidő és rugalmasság összehasonlítása, 12 fős számpéldával
 - [Hány négyzetméter iroda kell egy főre?](https://psg-irodahazak.hu/hany-negyzetmeter-iroda-kell-egy-fore): 8–10 m²/fő, kalkuláció 10, 20, 50 és 100 főre, közös területi szorzó, havi költség
+- [Üzemeltetési díj irodabérlésnél](https://psg-irodahazak.hu/hirek/uzemeltetesi-dij-irodaberles): mit tartalmaz az üzemeltetési díj, és mekkora a budapesti irodaházakban
 
-## Kategóriák
+## Kategóriaoldalak (alpiacok és irodatípusok)
 
-- [Kiadó belvárosi irodák](https://psg-irodahazak.hu/budapest/kiado-belvarosi-irodak)
-- [Kiadó irodák az V. kerületben](https://psg-irodahazak.hu/budapest/kiado-irodak-v-kerulet)
-- [Kiadó Váci úti irodák](https://psg-irodahazak.hu/budapest/kiado-vaci-uti-irodak)
-- [Kiadó irodák a XI. kerületben](https://psg-irodahazak.hu/budapest/kiado-irodak-xi-kerulet)
-- [Kiadó budai irodák](https://psg-irodahazak.hu/budapest/kiado-budai-irodak)
-- [Kiadó bel-budai irodák](https://psg-irodahazak.hu/budapest/kiado-bel-budai-irodak)
-- [Kiadó pesti irodák](https://psg-irodahazak.hu/budapest/kiado-pesti-irodak)
-- [Kiadó azonnali szolgáltatott irodák](https://psg-irodahazak.hu/budapest/kiado-azonnali-szolgaltatott-irodak)
+- [Kiadó belvárosi irodák](https://psg-irodahazak.hu/budapest/kiado-belvarosi-irodak): V., VI., VII. kerület, 54 irodaház
+- [Kiadó irodák V. kerület](https://psg-irodahazak.hu/budapest/kiado-irodak-v-kerulet): a belváros prémium irodaházai
+- [Kiadó Váci úti irodák](https://psg-irodahazak.hu/budapest/kiado-vaci-uti-irodak): XIII. kerület, Váci úti irodafolyosó, 53 irodaház
+- [Kiadó pesti irodák](https://psg-irodahazak.hu/budapest/kiado-pesti-irodak): a pesti oldal teljes kínálata
+- [Kiadó budai irodák](https://psg-irodahazak.hu/budapest/kiado-budai-irodak): a budai oldal teljes kínálata
+- [Kiadó bel-budai irodák](https://psg-irodahazak.hu/budapest/kiado-bel-budai-irodak): I., II., XII. kerület
+- [Kiadó irodák XI. kerület](https://psg-irodahazak.hu/budapest/kiado-irodak-xi-kerulet): Dél-Buda, Infopark, Budapart
+- [Kiadó azonnali szolgáltatott irodák](https://psg-irodahazak.hu/budapest/kiado-azonnali-szolgaltatott-irodak): bútorozott, azonnal beköltözhető irodák és coworking, EUR/fő/hó áron
+- [Kiadó zöld irodák](https://psg-irodahazak.hu/budapest/kiado-zold-irodak): BREEAM vagy LEED minősítésű irodaházak
+- [Kiadó új irodaházak](https://psg-irodahazak.hu/budapest/kiado-uj-irodahazak): új építésű és épülő irodaházak
+- [Kiadó klasszikus irodaházak](https://psg-irodahazak.hu/budapest/kiado-klasszikus-irodahazak): felújított történelmi épületek, paloták
 
-## Opcionális
+## Irodaház-adatlapok (példák a 230-ból)
 
-- [Hírek](https://psg-irodahazak.hu/hirek): irodapiaci hírek és ügyletek.
+Egy inaktív adatlap (az épületet jelenleg nem közvetítjük) megmarad az épület alapadataival, díj nélkül. Minden aktív adatlap tartalmazza: cím, építés éve, összterület, jelenleg kiadó terület, minimum kiadó terület, bérleti díj sáv, üzemeltetési díj, parkolás típusa és díja, közös területi arány, minimum bérleti időszak, épületjellemzők, bemutató szöveg.
+
+- [Bank Center](https://psg-irodahazak.hu/kiado-iroda/bank-center): V. kerület, Szabadság tér 7., 32 000 m², BREEAM Excellent
+- [Infopark E](https://psg-irodahazak.hu/kiado-iroda/infopark-e): XI. kerület, Neumann János utca 1., 16 440 m²
+- [Promenade Gardens](https://psg-irodahazak.hu/kiado-iroda/promenade-gardens-irodahaz): XIII. kerület, Váci út 80., 25 000 m²
+- [Agora Tower](https://psg-irodahazak.hu/kiado-iroda/agora-tower): XIII. kerület, Váci út 118., 34 000 m²
+- [Duna Tower](https://psg-irodahazak.hu/kiado-iroda/duna-tower): XIII. kerület, Népfürdő utca 22., 29 600 m²
+- [Váci 33](https://psg-irodahazak.hu/kiado-iroda/vaci-33-irodahaz): XIII. kerület, Váci út 33., 17 500 m²
+- [Capital Square](https://psg-irodahazak.hu/kiado-iroda/capital-square-irodahaz): XIII. kerület, Váci út 76., 32 650 m²
+- [White House](https://psg-irodahazak.hu/kiado-iroda/white-house-irodahaz): XIII. kerület, Váci út 47., 21 540 m²
+- [myhive Átrium Park](https://psg-irodahazak.hu/kiado-iroda/myhive-atrium-park): XIII. kerület, Váci út 45., 31 200 m²
+- [East-West Business Center](https://psg-irodahazak.hu/kiado-iroda/east-west-business-center): VIII. kerület, Rákóczi út 1., 23 100 m²
+- [Buda Square](https://psg-irodahazak.hu/kiado-iroda/buda-square-irodahaz): III. kerület, Lajos utca 48., 17 670 m²
+- [Krisztina Palace](https://psg-irodahazak.hu/kiado-iroda/krisztina-palace): XII. kerület, Nagyenyed utca 8., 18 100 m²
+- [Alkotás Point](https://psg-irodahazak.hu/kiado-iroda/alkotas-point-irodahaz): XII. kerület, Alkotás utca 50., 25 700 m²
+- [Nordic Light](https://psg-irodahazak.hu/kiado-iroda/nordic-light-irodahaz): XIII. kerület, Váci út 96., 26 200 m²
+- [Mill Park](https://psg-irodahazak.hu/kiado-iroda/mill-park-irodahaz): IX. kerület, Soroksári út 44., 35 800 m²
+- [Víziváros Office Center](https://psg-irodahazak.hu/kiado-iroda/vizivaros-office-center): II. kerület, Kapás utca 6., 13 540 m²
+- [Árpád Center](https://psg-irodahazak.hu/kiado-iroda/arpad-center): XIII. kerület, Árbóc utca 6., 5 400 m²
+- [Európa Center](https://psg-irodahazak.hu/kiado-iroda/europa-center-irodahaz): VII. kerület, Károly körút 11., 3 220 m²
+
+## Szolgáltatások
+
+- Irodakeresés Budapesten: igényfelmérés, ajánlatok 24 órán belül, bejárások, ültetési terv a rövidlistás irodákra, a bérleti szerződés letárgyalása
+- Bérleti szerződés újratárgyalása: lejáró vagy 5 éve futó irodabérleti szerződések újratárgyalása a meglévő bérbeadóval, sikerdíjas alapon
+- Bérlőképviselet: a bérlő kizárólagos képviselete nagyobb irodakeresésnél, a bérbeadótól független tanácsadással
+- Szolgáltatott iroda közvetítés: bútorozott, azonnal beköltözhető irodák és coworking terek
+- Irodaház értékesítés: eladó irodaházak, irodák, telkek Budapesten és környékén
+- Raktár- és ipari ingatlan keresés: a testvéroldalon, https://psg-raktarak.hu
+- Ingatlanpiaci tanácsadás: irodaméret-kalkuláció, költségbecslés, alpiaci díjsávok
+
+## Optional
+
+- [Adatvédelmi nyilatkozat](https://psg-irodahazak.hu/adatvedelmi-nyilatkozat)
+- [Impresszum](https://psg-irodahazak.hu/impresszum): cégjegyzékszám 01-09-191972, adószám 24963200-2-41
+- [Angol nyelvű főoldal](https://psg-irodahazak.hu/home)
 - [Sitemap](https://psg-irodahazak.hu/sitemap.xml)
+
